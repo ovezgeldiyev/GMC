@@ -1,0 +1,65 @@
+.typography {
+  margin: 150px 0;
+  &__inner {
+    &-title {
+      margin-bottom: 50px;
+      h1 {
+        color: $primary;
+      }
+    }
+    &-content {
+      margin-bottom: 30px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}
+// 1380px
+@mixin typography-xxxlg-xxxxlg {
+  .typography {
+    margin: 120px 0;
+  }
+}
+// 1180px
+@mixin typography-xlg-xxlg {
+  .typography {
+    margin: 90px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 40px;
+      }
+    }
+  }
+}
+// 930px
+@mixin typography-md-lg {
+  .typography {
+    margin: 70px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 30px;
+      }
+    }
+  }
+}
+// 750px
+@mixin typography-sm-md {
+  .typography {
+  }
+}
+// 650px
+@mixin typography-sm-md-extra {
+  .typography {
+  }
+}
+// 540px
+@mixin typography-xsm-sm {
+  .typography {
+  }
+}
+// 420px
+@mixin typography-xxsm-xsm {
+  .typography {
+  }
+}

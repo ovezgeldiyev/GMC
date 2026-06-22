@@ -1,0 +1,240 @@
+.blog {
+  margin: 150px 0;
+  &.last {
+    margin-bottom: 60px;
+  }
+  &__inner {
+    &-title {
+      text-align: center;
+      color: $black;
+      max-width: 1164px;
+      margin: 0 auto 40px;
+      &.start {
+        text-align: start;
+        max-width: unset;
+        h1,
+        h2 {
+          color: $primary;
+        }
+      }
+      h2 {
+        margin-bottom: 30px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+    &-row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -12px 40px;
+    }
+    &-foot {
+      display: flex;
+      justify-content: center;
+    }
+  }
+  &Item {
+    width: calc(33.3% - 24px);
+    margin: 10px 12px;
+    background: rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 30px;
+    padding: 11px 11px 32px 11px;
+    color: $black;
+    &:hover {
+      opacity: 1;
+      border-color: $primary;
+      img {
+        transform: scale(1.1);
+      }
+    }
+    &__image {
+      width: 100%;
+      padding-bottom: 75%;
+      position: relative;
+      border-radius: 26px;
+      overflow: hidden;
+      margin-bottom: 18px;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        transition: 0.3s ease;
+      }
+    }
+    h4 {
+      margin-bottom: 5px;
+    }
+    h6 {
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+    p {
+      font-weight: 300;
+    }
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .blog {
+    margin: 120px 0;
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .blog {
+    margin: 90px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 30px;
+      }
+      &-row {
+        margin: 0 -6px 30px;
+      }
+      h2 {
+        margin-bottom: 20px;
+      }
+    }
+    &Item {
+      margin: 6px;
+      width: calc(33.3% - 12px);
+      border-radius: 20px;
+      padding-bottom: 20px;
+      &__image {
+        border-radius: 20px;
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .blog {
+    margin: 70px 0;
+    &__inner {
+      &-row {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 0 -10px 30px;
+      }
+    }
+    &Item {
+      width: calc(50% - 20px);
+      margin: 10px;
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .blog {
+    &__inner {
+      &-row {
+        margin: 0 -6px 30px;
+      }
+    }
+    &Item {
+      width: calc(50% - 12px);
+      margin: 6px;
+    }
+  }
+}
+// 650px
+@include sm-md-extra {
+  .blog {
+    &__inner {
+      &-row {
+        margin: 0 0 30px;
+        flex-direction: column;
+      }
+      &-title {
+        margin-bottom: 20px;
+      }
+      h2 {
+        margin-bottom: 30px;
+      }
+    }
+    &Item {
+      width: 100%;
+      margin: 0 0 20px 0;
+      border-radius: 30px;
+      &:last-child {
+        margin: 0;
+      }
+      &__image {
+        border-radius: 26px;
+      }
+    }
+  }
+}
+.article {
+  margin: 100px 0;
+  &__inner {
+    &-title {
+      margin-bottom: 28px;
+      h1 {
+        margin-bottom: 28px;
+        color: $primary;
+      }
+      h3 {
+        color: $black;
+      }
+    }
+    &-text {
+      margin-bottom: 33px;
+      &:last-child {
+        margin: 0;
+      }
+      p {
+        font-weight: 300;
+        color: $black;
+      }
+    }
+    &-banner {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.05);
+      border: 1px solid rgba(0, 0, 0, 0.2);
+      border-radius: 30px;
+      padding: 10px;
+      margin-bottom: 33px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .article {
+    margin: 90px 0;
+    &__inner {
+      h1 {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .article {
+    margin: 70px 0;
+  }
+}
+// 650px
+@include sm-md-extra {
+  .article {
+    margin: 60px 0;
+    &__inner {
+      &-banner {
+        padding: 6px;
+        border-radius: 20px;
+      }
+      &-title {
+        margin-bottom: 20px;
+      }
+      &-text {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}

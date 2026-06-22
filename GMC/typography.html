@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Typography</title>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header" id="header">
+      <div class="auto__container">
+        <div class="header__inner">
+          <a href="index.html" class="header__inner-logo">
+            <img src="./images/logo.svg" alt="" />
+          </a>
+          <div class="header__inner-side">
+            <nav class="nav" id="menu">
+              <div class="nav__inner">
+                <ul class="nav__inner-links">
+                  <li>
+                    <a href="index.html" class="nav__inner-link"> Home </a>
+                  </li>
+                  <li class="drop">
+                    <button
+                      type="button"
+                      class="nav__inner-link dropBtn"
+                      data-drop="#drop-1"
+                    >
+                      Specializace
+                      <svg>
+                        <use xlink:href="#chevron-bottom"></use>
+                      </svg>
+                    </button>
+                    <div class="dropMenu dropEvent" id="drop-1">
+                      <a href="specialization.html"> Cévní poradna </a>
+                      <a href="#"> Všeobecná chirurgie </a>
+                      <a href="#"> Kýlní poradna </a>
+                      <a href="#"> Chirurgie nohy </a>
+                      <a href="#"> Proktologická poradna </a>
+                      <a href="#"> Vyhodit </a>
+                      <a href="#"> Chirurgie ruky </a>
+                      <a href="#"> Ortopedie </a>
+                    </div>
+                  </li>
+                  <li>
+                    <a href="pricing.html" class="nav__inner-link"> Ceník </a>
+                  </li>
+                  <li>
+                    <a href="about.html" class="nav__inner-link"> O nás </a>
+                  </li>
+                  <li>
+                    <a href="#" class="nav__inner-link"> Reference </a>
+                  </li>
+                  <li>
+                    <a href="about.html" class="nav__inner-link"> About Us </a>
+                  </li>
+                  <li>
+                    <a href="contact.html" class="nav__inner-link"> Kontakt </a>
+                  </li>
+                </ul>
+                <div class="nav__inner-buttons">
+                  <div class="social">
+                    <a href="#">
+                      <svg>
+                        <use xlink:href="#facebook"></use>
+                      </svg>
+                    </a>
+                    <a href="#">
+                      <svg>
+                        <use xlink:href="#instagram"></use>
+                      </svg>
+                    </a>
+                    <a href="#">
+                      <svg>
+                        <use xlink:href="#linkedin"></use>
+                      </svg>
+                    </a>
+                  </div>
+                  <button
+                    type="button"
+                    class="button primary modallBtn"
+                    data-tab="#modal-1"
+                  >
+                    Poslat dotaz
+                    <span>
+                      <svg>
+                        <use xlink:href="#arrow-right"></use>
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="lang">
+                    <div class="lang__head" id="langBtn">
+                      <span
+                        ><img src="./images/icons/flags/uk.svg" alt=""
+                      /></span>
+                      <p>EN</p>
+                      <svg>
+                        <use xlink:href="#chevron-bottom2"></use>
+                      </svg>
+                    </div>
+                    <div class="lang__body" id="langBody">
+                      <a href="#">
+                        <span
+                          ><img src="./images/icons/flags/uk.svg" alt=""
+                        /></span>
+                        <p>EN</p>
+                      </a>
+                      <a href="#">
+                        <span
+                          ><img src="./images/icons/flags/uk.svg" alt=""
+                        /></span>
+                        <p>EN</p>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </nav>
+            <div class="header__inner-buttons">
+              <button type="button" class="searchBtn" id="searchBtn">
+                <svg>
+                  <use xlink:href="#searchIcon"></use>
+                </svg>
+              </button>
+              <div class="burger" id="menuBtn">
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="search" id="searchContent">
+      <div class="search__inner">
+        <div class="searchInput">
+          <input type="search" placeholder="Search here Specializace" />
+          <button type="button" class="searchBtn">
+            <svg>
+              <use xlink:href="#searchIcon"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- header end
+    =========================================== -->
+    <main class="main">
+      <!-- typography start
+    =========================================== -->
+      <section class="typography">
+        <div class="auto__container">
+          <div class="typography__inner editor-block">
+            <div class="typography__inner-title">
+              <div class="breadcrumb">
+                <h5>
+                  <a href="#"> Home </a>
+                </h5>
+                <span>
+                  <img src="./images/icons/chevron-right.svg" alt="" />
+                </span>
+                <h5>Typografie</h5>
+              </div>
+              <h1>Typografie</h1>
+            </div>
+            <div class="typography__inner-content">
+              <h1>Lorem Ipsum is simply dummy text</h1>
+              <p>
+                Lorem Ipsum is simply dummy text of the printing and typesetting
+                industry. Lorem Ipsum has <a href="#">been the industry's</a>  standard dummy
+                text ever since the 1500s, when an unknown printer took a galley
+                of type and scrambled it to make a type specimen book.
+              </p>
+            </div>
+            <div class="typography__inner-content">
+              <h2>Lorem Ipsum is text</h2>
+              <p>
+                Lorem Ipsum is simply dummy text of the printing and typesetting
+                industry. Lorem Ipsum has been the industry's standard dummy
+                text ever since the 1500s, when an unknown printer took a galley
+                of type and scrambled it to make a type specimen book.
+              </p>
+            </div>
+            <div class="typography__inner-content">
+              <h4>Lorem Ipsum</h4>
+              <p>
+                It is a long established fact that a reader will be distracted
+                by the readable content of a page when looking at its layout.
+                The point of using Lorem Ipsum is that it has a more-or-less
+                normal distribution of letters, as opposed to using 'Content
+                here, content here', making it look like readable English.
+              </p>
+            </div>
+            <div class="typography__inner-content">
+              <h4>Lorem Ipsum is text</h4>
+              <ol>
+                <li>Lorem ipsum dolor sit amet</li>
+                <li>Lorem ipsum dolor sit amet</li>
+                <li>Lorem ipsum dolor sit amet</li>
+                <li>Lorem ipsum dolor sit amet</li>
+                <li>
+                  Lorem Ipsum is simply dummy text of the printing and
+                  typesetting industry.
+                </li>
+                <li>Lorem ipsum dolor sit amet</li>
+              </ol>
+            </div>
+            <div class="typography__inner-content">
+              <h2>Lorem Ipsum is simply dummy text</h2>
+              <ul>
+                <li>
+                  <h4>Lorem Ipsum:</h4>
+                  <p>
+                    Lorem Ipsum is simply dummy text of the printing and
+                    typesetting industry. Lorem Ipsum has been the industry's
+                    standard dummy text ever since the 1500s. It is a long
+                    established fact that a reader will be distracted by the
+                    readable content of a page when looking at its layout.
+                  </p>
+                </li>
+                <li>
+                  <h4>Lorem Ipsum:</h4>
+                  <p>
+                    Lorem Ipsum is simply dummy text of the printing and
+                    typesetting industry. Lorem Ipsum has been the industry's
+                    standard dummy text ever since the 1500s.
+                  </p>
+                </li>
+                <li>
+                  <h4>Lorem Ipsum is simply dummy text</h4>
+                  <p>
+                    Lorem Ipsum is simply dummy text of the printing and
+                    typesetting industry. Lorem Ipsum has been the industry's
+                    standard dummy text ever since the 1500s.
+                  </p>
+                </li>
+                <li>
+                  <h4>Lorem Ipsum is simply dummy text</h4>
+                  <p>
+                    Lorem Ipsum is simply dummy text of the printing and
+                    typesetting industry.
+                  </p>
+                </li>
+              </ul>
+            </div>
+            <div class="typography__inner-content">
+              <h4>Lorem Ipsum</h4>
+              <p>
+                Lorem Ipsum is simply dummy text of the printing and typesetting
+                industry. Lorem Ipsum has been the industry's standard dummy
+                text ever since the 1500s, when an unknown printer took a galley
+                of type and scrambled it to make a type specimen book.
+              </p>
+              <p>
+                It has survived not only five centuries, but also the leap into
+                electronic typesetting, remaining essentially unchanged. It was
+                popularised in the 1960s with the release of Letraset sheets
+                containing Lorem Ipsum passages, and more recently with desktop
+                publishing software like Aldus PageMaker including versions of
+                Lorem Ipsum.
+              </p>
+            </div>
+            <div class="table__wrapper">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Table Heading 1</th>
+                    <th>Table Heading 2</th>
+                    <th>Table Heading 3</th>
+                    <th>Table Heading 4</th>
+                    <th>Table Heading 5</th>
+                    <th>Table Heading 6</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                  </tr>
+                  <tr>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                  </tr>
+                  <tr>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                  </tr>
+                  <tr>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                  </tr>
+                  <tr>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                  </tr>
+                  <tr>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                  </tr>
+                  <tr>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                  </tr>
+                  <tr>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                    <td>lorem Ipsum</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- typography end
+=========================================== -->
+      <!-- footer start
+    =========================================== -->
+      <footer class="footer">
+        <div class="auto__container">
+          <div class="footer__inner">
+            <div class="footer__inner-main">
+              <div class="footer__inner-logo">
+                <img src="./images/footer-logo.svg" alt="" />
+              </div>
+              <p>
+                Our vision is to provide convenience and help increase your
+                sales business.
+              </p>
+            </div>
+            <div class="footer__inner-row">
+              <span class="footer__inner-line"></span>
+              <div class="footer__inner-col">
+                <h6 class="sm">About</h6>
+                <div class="footer__inner-links">
+                  <a href="#"> How it works </a>
+                  <a href="#"> Featured </a>
+                  <a href="#"> Partnership </a>
+                  <a href="#"> Bussiness Relation </a>
+                </div>
+              </div>
+              <div class="footer__inner-col">
+                <h6 class="sm">Community</h6>
+                <div class="footer__inner-links">
+                  <a href="#"> Events</a>
+                  <a href="#"> Blog </a>
+                  <a href="#"> Podcast </a>
+                  <a href="#"> Invite a friend </a>
+                </div>
+              </div>
+              <div class="footer__inner-col">
+                <h6 class="sm">Socials</h6>
+                <div class="footer__inner-links">
+                  <a href="#"> Discord </a>
+                  <a href="#"> Instagram </a>
+                  <a href="#"> Twitter </a>
+                  <a href="#"> Facebook </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="auto__container">
+            <div class="copy__inner">
+              <a href="#"> Terms & Condition </a>
+              <p>©2022 Galerie Medical Center All rights reserved</p>
+              <a href="#"> Privacy & Policy </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- footer end
+    =========================================== -->
+      <div class="modall" id="modal-1">
+        <div class="modall__inner">
+          <div
+            class="modall__inner-close modallClose"
+            data-modal="modal-1"
+          ></div>
+          <section class="form ex">
+            <div class="auto__container">
+              <form class="form__inner editor-block">
+                <div class="form__inner-title">
+                  <h2>Pošlete nám dotaz</h2>
+                </div>
+                <div class="form__inner-row">
+                  <div class="input__outer">
+                    <p>Jméno</p>
+                    <div class="input">
+                      <input type="text" placeholder="Jméno" />
+                      <span class="sm">
+                        <img src="./images/icons/form/user.svg" alt="" />
+                      </span>
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <p>Příjmení</p>
+                    <div class="input">
+                      <input type="text" placeholder="Příjmení" />
+                      <span class="sm">
+                        <img src="./images/icons/form/user.svg" alt="" />
+                      </span>
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <p>Telefon</p>
+                    <div class="input">
+                      <input type="tel" placeholder="Telefon" />
+                      <span>
+                        <img src="./images/icons/form/phone.svg" alt="" />
+                      </span>
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <p>E-mail</p>
+                    <div class="input">
+                      <input type="email" placeholder="E-mail" />
+                      <span class="med">
+                        <img src="./images/icons/form/mail.svg" alt="" />
+                      </span>
+                    </div>
+                  </div>
+                  <div class="input__outer big">
+                    <p>Text dotazu</p>
+                    <div class="input">
+                      <textarea
+                        name=""
+                        id=""
+                        placeholder="Text dotazu"
+                        rows="4"
+                      ></textarea>
+                      <span>
+                        <img src="./images/icons/form/message.svg" alt="" />
+                      </span>
+                    </div>
+                  </div>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span> </span>
+                    </div>
+                    <p>
+                      Welcome to Burger Bliss, where we take your cravings to a
+                      whole new level! Our mouthwatering burgers are made from
+                      100% beef and are served on freshly baked buns.
+                    </p>
+                  </label>
+                </div>
+                <div class="form__inner-foot">
+                  <button type="submit" class="button primary">
+                    Submit
+                    <span>
+                      <svg>
+                        <use xlink:href="#arrow-right-sm"></use>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <!-- Sprites
+    =========================================== -->
+    <svg style="display: none">
+      <symbol id="chevron-bottom" viewBox="0 0 14 8">
+        <path
+          d="M13.4518 1.49625L7.54305 7.32894C7.48817 7.38317 7.423 7.42619 7.35127 7.45554C7.27954 7.48489 7.20265 7.5 7.125 7.5C7.04735 7.5 6.97046 7.48489 6.89873 7.45554C6.827 7.42619 6.76183 7.38317 6.70695 7.32894L0.798161 1.49625C0.687288 1.38681 0.625 1.23837 0.625 1.08359C0.625 0.928814 0.687288 0.780375 0.798161 0.67093C0.909034 0.561485 1.05941 0.5 1.21621 0.5C1.37301 0.5 1.52338 0.561485 1.63425 0.67093L7.125 6.09168L12.6157 0.67093C12.6706 0.616738 12.7358 0.573751 12.8075 0.544423C12.8793 0.515095 12.9562 0.5 13.0338 0.5C13.1114 0.5 13.1883 0.515095 13.26 0.544423C13.3318 0.573751 13.3969 0.616738 13.4518 0.67093C13.5067 0.725122 13.5503 0.789456 13.58 0.860261C13.6097 0.931066 13.625 1.00695 13.625 1.08359C13.625 1.16023 13.6097 1.23612 13.58 1.30692C13.5503 1.37773 13.5067 1.44206 13.4518 1.49625Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="chevron-bottom2" viewBox="0 0 9 6">
+        <path
+          d="M8.90745 1.12334C9.03085 0.973124 9.03085 0.729567 8.90745 0.579346C8.78406 0.429118 8.58399 0.429118 8.4606 0.579346L8.90745 1.12334ZM5.33919 4.92337L5.11579 4.65133L5.33919 4.92337ZM4.44548 4.92337L4.66888 4.65133L4.44548 4.92337ZM1.3241 0.579346C1.20068 0.429118 1.00061 0.429118 0.877189 0.579346C0.753833 0.729567 0.753833 0.973124 0.877189 1.12334L1.3241 0.579346ZM8.4606 0.579346L5.11579 4.65133L5.56264 5.19533L8.90745 1.12334L8.4606 0.579346ZM4.66888 4.65133L1.3241 0.579346L0.877189 1.12334L4.22203 5.19533L4.66888 4.65133ZM5.11579 4.65133C4.99237 4.80159 4.7923 4.80159 4.66888 4.65133L4.22203 5.19533C4.59222 5.64601 5.19245 5.64601 5.56264 5.19533L5.11579 4.65133Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="arrow-right" viewBox="0 0 18 15">
+        <path
+          d="M17.0866 7.0855L11.476 1.20554C11.2745 0.9589 10.9203 0.930149 10.685 1.14142C10.4496 1.35264 10.4222 1.72383 10.6238 1.97047C10.6426 1.99347 10.663 2.01494 10.685 2.0346L15.3361 6.91496L1.8108 6.91496C1.50096 6.91496 1.24976 7.17822 1.24976 7.50298C1.24976 7.82774 1.50096 8.09096 1.8108 8.09096L15.3361 8.09096L10.685 12.9654C10.4496 13.1766 10.4222 13.5478 10.6238 13.7945C10.8254 14.0411 11.1795 14.0699 11.4148 13.8586C11.4368 13.8389 11.4573 13.8175 11.476 13.7945L17.0866 7.9145C17.3041 7.68525 17.3041 7.31486 17.0866 7.0855Z"
+          fill="currentColor"
+          stroke="currentColor"
+        />
+      </symbol>
+      <symbol id="arrow-right-sm" viewBox="0 0 14 12">
+        <path
+          d="M0.0750151 5.85033C0.0750151 6.00548 0.136142 6.15427 0.244948 6.26398C0.353755 6.37369 0.501328 6.43533 0.655204 6.43533H12.0189L7.78717 10.7014C7.73327 10.7558 7.69051 10.8203 7.66133 10.8913C7.63216 10.9623 7.61715 11.0385 7.61715 11.1153C7.61715 11.1922 7.63216 11.2683 7.66133 11.3393C7.69051 11.4103 7.73327 11.4749 7.78717 11.5292C7.84108 11.5836 7.90507 11.6267 7.9755 11.6561C8.04594 11.6855 8.12142 11.7007 8.19766 11.7007C8.27389 11.7007 8.34938 11.6855 8.41981 11.6561C8.49024 11.6267 8.55423 11.5836 8.60814 11.5292L13.8298 6.26421C13.8838 6.20988 13.9266 6.14536 13.9558 6.07435C13.985 6.00333 14 5.9272 14 5.85033C14 5.77345 13.985 5.69732 13.9558 5.62631C13.9266 5.55529 13.8838 5.49077 13.8298 5.43644L8.60814 0.171438C8.49927 0.061668 8.35162 -1.15661e-09 8.19766 0C8.0437 1.15661e-09 7.89604 0.061668 7.78717 0.171438C7.67831 0.281208 7.61715 0.430087 7.61715 0.585325C7.61715 0.740563 7.67831 0.889443 7.78717 0.999213L12.0189 5.26533H0.655204C0.501328 5.26533 0.353755 5.32696 0.244948 5.43667C0.136142 5.54638 0.0750151 5.69517 0.0750151 5.85033Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="searchIcon" viewBox="0 0 24 24">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M11.739 2C17.109 2 21.477 6.368 21.477 11.738C21.477 14.2715 20.5047 16.5823 18.9136 18.3165L22.0444 21.4407C22.3374 21.7337 22.3384 22.2077 22.0454 22.5007C21.8994 22.6487 21.7064 22.7217 21.5144 22.7217C21.3234 22.7217 21.1314 22.6487 20.9844 22.5027L17.8159 19.343C16.1491 20.6778 14.0357 21.477 11.739 21.477C6.369 21.477 2 17.108 2 11.738C2 6.368 6.369 2 11.739 2ZM11.739 3.5C7.196 3.5 3.5 7.195 3.5 11.738C3.5 16.281 7.196 19.977 11.739 19.977C16.281 19.977 19.977 16.281 19.977 11.738C19.977 7.195 16.281 3.5 11.739 3.5Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="facebook" viewBox="0 0 10 22">
+        <path
+          d="M2.55277 22V11.677H0V7.96017H2.55277V4.78555C2.55277 2.2909 4.0607 0 7.53529 0C8.9421 0 9.98237 0.14421 9.98237 0.14421L9.9004 3.61506C9.9004 3.61506 8.83949 3.60402 7.68178 3.60402C6.42879 3.60402 6.22804 4.22145 6.22804 5.24623V7.96017H10L9.83588 11.677H6.22804V22H2.55277Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="instagram" viewBox="0 0 22 22">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M6.465 0.066C7.638 0.012 8.012 0 11 0C13.988 0 14.362 0.013 15.534 0.066C16.706 0.119 17.506 0.306 18.206 0.577C18.939 0.854 19.604 1.287 20.154 1.847C20.714 2.396 21.146 3.06 21.422 3.794C21.694 4.494 21.88 5.294 21.934 6.464C21.988 7.639 22 8.013 22 11C22 13.988 21.987 14.362 21.934 15.535C21.881 16.705 21.694 17.505 21.422 18.205C21.146 18.9391 20.7133 19.6042 20.154 20.154C19.604 20.714 18.939 21.146 18.206 21.422C17.506 21.694 16.706 21.88 15.536 21.934C14.362 21.988 13.988 22 11 22C8.012 22 7.638 21.987 6.465 21.934C5.295 21.881 4.495 21.694 3.795 21.422C3.06092 21.146 2.39582 20.7133 1.846 20.154C1.28638 19.6047 0.853315 18.9399 0.577 18.206C0.306 17.506 0.12 16.706 0.066 15.536C0.012 14.361 0 13.987 0 11C0 8.012 0.013 7.638 0.066 6.466C0.119 5.294 0.306 4.494 0.577 3.794C0.853723 3.06008 1.28712 2.39531 1.847 1.846C2.39604 1.2865 3.06047 0.853443 3.794 0.577C4.494 0.306 5.294 0.12 6.464 0.066H6.465ZM15.445 2.046C14.285 1.993 13.937 1.982 11 1.982C8.063 1.982 7.715 1.993 6.555 2.046C5.482 2.095 4.9 2.274 4.512 2.425C3.999 2.625 3.632 2.862 3.247 3.247C2.88205 3.60205 2.60118 4.03428 2.425 4.512C2.274 4.9 2.095 5.482 2.046 6.555C1.993 7.715 1.982 8.063 1.982 11C1.982 13.937 1.993 14.285 2.046 15.445C2.095 16.518 2.274 17.1 2.425 17.488C2.601 17.965 2.882 18.398 3.247 18.753C3.602 19.118 4.035 19.399 4.512 19.575C4.9 19.726 5.482 19.905 6.555 19.954C7.715 20.007 8.062 20.018 11 20.018C13.938 20.018 14.285 20.007 15.445 19.954C16.518 19.905 17.1 19.726 17.488 19.575C18.001 19.375 18.368 19.138 18.753 18.753C19.118 18.398 19.399 17.965 19.575 17.488C19.726 17.1 19.905 16.518 19.954 15.445C20.007 14.285 20.018 13.937 20.018 11C20.018 8.063 20.007 7.715 19.954 6.555C19.905 5.482 19.726 4.9 19.575 4.512C19.375 3.999 19.138 3.632 18.753 3.247C18.3979 2.88207 17.9657 2.60121 17.488 2.425C17.1 2.274 16.518 2.095 15.445 2.046ZM9.595 14.391C10.3797 14.7176 11.2534 14.7617 12.0669 14.5157C12.8805 14.2697 13.5834 13.7489 14.0556 13.0422C14.5278 12.3356 14.7401 11.4869 14.656 10.6411C14.572 9.79534 14.197 9.00497 13.595 8.405C13.2112 8.02148 12.7472 7.72781 12.2363 7.54515C11.7255 7.36248 11.1804 7.29536 10.6405 7.34862C10.1006 7.40187 9.57915 7.57418 9.1138 7.85313C8.64845 8.13208 8.25074 8.51074 7.9493 8.96185C7.64786 9.41296 7.45019 9.92529 7.37052 10.462C7.29084 10.9986 7.33115 11.5463 7.48854 12.0655C7.64593 12.5847 7.91648 13.0626 8.28072 13.4647C8.64496 13.8668 9.09382 14.1832 9.595 14.391ZM7.002 7.002C7.52702 6.47697 8.15032 6.0605 8.8363 5.77636C9.52228 5.49222 10.2575 5.34597 11 5.34597C11.7425 5.34597 12.4777 5.49222 13.1637 5.77636C13.8497 6.0605 14.473 6.47697 14.998 7.002C15.523 7.52702 15.9395 8.15032 16.2236 8.8363C16.5078 9.52228 16.654 10.2575 16.654 11C16.654 11.7425 16.5078 12.4777 16.2236 13.1637C15.9395 13.8497 15.523 14.473 14.998 14.998C13.9377 16.0583 12.4995 16.654 11 16.654C9.50046 16.654 8.06234 16.0583 7.002 14.998C5.94166 13.9377 5.34597 12.4995 5.34597 11C5.34597 9.50046 5.94166 8.06234 7.002 7.002ZM17.908 6.188C18.0381 6.06527 18.1423 5.91768 18.2143 5.75397C18.2863 5.59027 18.3248 5.41377 18.3274 5.23493C18.33 5.05609 18.2967 4.87855 18.2295 4.71281C18.1622 4.54707 18.0624 4.39651 17.936 4.27004C17.8095 4.14357 17.6589 4.04376 17.4932 3.97652C17.3275 3.90928 17.1499 3.87598 16.9711 3.87858C16.7922 3.88119 16.6157 3.91965 16.452 3.9917C16.2883 4.06374 16.1407 4.1679 16.018 4.298C15.7793 4.55103 15.6486 4.88712 15.6537 5.23493C15.6588 5.58274 15.7992 5.91488 16.0452 6.16084C16.2911 6.40681 16.6233 6.54723 16.9711 6.5523C17.3189 6.55737 17.655 6.42669 17.908 6.188Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="linkedin" viewBox="0 0 19 19">
+        <path
+          d="M18.9999 19.0001V12.0413C18.9999 8.62129 18.2637 6.00879 14.2737 6.00879C12.3499 6.00879 11.0674 7.05379 10.5449 8.05129H10.4974V6.31754L6.72119 6.31754L6.72119 19.0001H10.6637L10.6637 12.7063C10.6637 11.0438 10.9724 9.45254 13.0149 9.45254C15.0337 9.45254 15.0574 11.3288 15.0574 12.8013V18.9763H18.9999V19.0001Z"
+          fill="currentColor"
+        />
+        <path
+          d="M0.308594 6.3175L4.25109 6.3175L4.25109 19H0.308594L0.308594 6.3175Z"
+          fill="currentColor"
+        />
+        <path
+          d="M2.28 0C1.02125 0 0 1.02125 0 2.28C0 3.53875 1.02125 4.58375 2.28 4.58375C3.53875 4.58375 4.56 3.53875 4.56 2.28C4.56 1.02125 3.53875 0 2.28 0Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="phone" viewBox="0 0 24 24">
+        <path
+          d="M23.228 17.2752C23.1856 17.24 18.3888 13.8224 17.0936 14.036C16.4688 14.1464 16.112 14.5728 15.396 15.4256C15.1981 15.663 14.9956 15.8967 14.7888 16.1264C14.3363 15.979 13.8949 15.7993 13.468 15.5888C11.2644 14.516 9.48399 12.7356 8.4112 10.532C8.20069 10.1051 8.02103 9.66374 7.8736 9.2112C8.1088 8.996 8.4384 8.7184 8.5792 8.6C9.428 7.888 9.8536 7.5304 9.964 6.9048C10.1904 5.6096 6.76 0.8144 6.7248 0.7712C6.56858 0.549645 6.36512 0.36554 6.1291 0.232173C5.89308 0.0988074 5.63039 0.0195081 5.36 0C3.9696 0 0 5.1488 0 6.0168C0 6.0672 0.0728001 11.1904 6.3904 17.6168C12.8096 23.9272 17.9328 24 17.9832 24C18.8504 24 24 20.0304 24 18.64C23.9803 18.3696 23.9008 18.1069 23.7673 17.8709C23.6338 17.6349 23.4496 17.4314 23.228 17.2752ZM17.8944 22.3952C17.2 22.336 12.896 21.7688 7.52 16.488C2.2136 11.0856 1.6608 6.7744 1.6056 6.1064C2.65422 4.46051 3.92063 2.96402 5.3704 1.6576C5.4024 1.6896 5.4448 1.7376 5.4992 1.8C6.61106 3.31778 7.56886 4.94262 8.3584 6.6504C8.10165 6.9087 7.83027 7.15203 7.5456 7.3792C7.10415 7.71556 6.69879 8.0968 6.336 8.5168C6.27461 8.60293 6.23092 8.70038 6.20744 8.8035C6.18396 8.90663 6.18116 9.01339 6.1992 9.1176C6.3685 9.85098 6.6278 10.5606 6.9712 11.2304C8.20151 13.7568 10.243 15.798 12.7696 17.028C13.4392 17.3719 14.1489 17.6315 14.8824 17.8008C14.9866 17.8188 15.0934 17.816 15.1965 17.7926C15.2996 17.7691 15.3971 17.7254 15.4832 17.664C15.9047 17.2997 16.2873 16.8928 16.6248 16.4496C16.876 16.1504 17.2112 15.7512 17.3384 15.6384C19.0505 16.4272 20.679 17.3861 22.1992 18.5008C22.2656 18.5568 22.3128 18.6 22.344 18.628C21.0375 20.0782 19.5407 21.3449 17.8944 22.3936V22.3952Z"
+          fill="currentColor"
+        />
+        <path
+          d="M12.8 6.40078C14.0726 6.40205 15.2928 6.90817 16.1927 7.80807C17.0926 8.70797 17.5987 9.92813 17.6 11.2008C17.6 11.413 17.6843 11.6164 17.8343 11.7665C17.9843 11.9165 18.1878 12.0008 18.4 12.0008C18.6122 12.0008 18.8157 11.9165 18.9657 11.7665C19.1157 11.6164 19.2 11.413 19.2 11.2008C19.1981 9.50398 18.5232 7.87722 17.3234 6.6774C16.1236 5.47758 14.4968 4.80269 12.8 4.80078C12.5878 4.80078 12.3843 4.88507 12.2343 5.0351C12.0843 5.18513 12 5.38861 12 5.60078C12 5.81295 12.0843 6.01644 12.2343 6.16647C12.3843 6.3165 12.5878 6.40078 12.8 6.40078Z"
+          fill="currentColor"
+        />
+        <path
+          d="M12.8 2.40273C15.1331 2.40549 17.3698 3.33351 19.0195 4.98323C20.6692 6.63296 21.5972 8.86967 21.6 11.2027C21.6 11.4149 21.6843 11.6184 21.8343 11.7684C21.9843 11.9184 22.1878 12.0027 22.4 12.0027C22.6122 12.0027 22.8157 11.9184 22.9657 11.7684C23.1157 11.6184 23.2 11.4149 23.2 11.2027C23.1968 8.44546 22.1001 5.80202 20.1504 3.85233C18.2007 1.90264 15.5573 0.80591 12.8 0.802734C12.5878 0.802734 12.3843 0.88702 12.2343 1.03705C12.0843 1.18708 12 1.39056 12 1.60273C12 1.81491 12.0843 2.01839 12.2343 2.16842C12.3843 2.31845 12.5878 2.40273 12.8 2.40273Z"
+          fill="currentColor"
+        />
+      </symbol>
+    </svg>
+    <!-- js
+    =========================================== -->
+    <script src="./js/jquery.js"></script>
+    <script src="./js/slick.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

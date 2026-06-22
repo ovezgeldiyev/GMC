@@ -1,0 +1,401 @@
+// 1680px
+@include xxxxxlg-xxxxxxlg {
+  .lang {
+    margin-left: 14px;
+    font-size: 16px;
+  }
+  @include header-xxxxxlg-xxxxxxlg;
+  @include nav-xxxxxlg-xxxxxxlg;
+}
+// 1500px
+@include xxxxlg-xxxxxlg {
+  h1 {
+    font-size: 60px;
+    line-height: 120%;
+  }
+  h2 {
+    font-size: 44px;
+    line-height: 120%;
+  }
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 50px;
+  }
+  h2 {
+    font-size: 40px;
+  }
+  h4 {
+    font-size: 24px;
+    line-height: 122%;
+  }
+  p {
+    &.big {
+      font-size: 18px;
+      line-height: 150%;
+    }
+  }
+  .social {
+    a {
+      margin-bottom: 10px;
+    }
+  }
+  .search {
+    &__inner {
+      padding: 120px 30px 0;
+    }
+    &Btn {
+      width: 36px;
+      height: 36px;
+    }
+    &Input {
+      max-width: 460px;
+    }
+  }
+  .button {
+    font-size: 16px;
+    line-height: 120%;
+    &.secondary {
+      padding: 12px 20px;
+      font-size: 20px;
+      line-height: 25px;
+      svg {
+        width: 20px;
+        height: 20px;
+        margin-right: 14px;
+      }
+    }
+    span {
+      width: 30px;
+      height: 30px;
+      margin-left: 12px;
+    }
+  }
+  @include header-xxxlg-xxxxlg;
+  @include nav-xxxlg-xxxxlg;
+  @include hero-xxxlg-xxxxlg;
+  @include info-xxxlg-xxxxlg;
+  @include about-xxxlg-xxxxlg;
+  @include team-xxxlg-xxxxlg;
+  @include reviews-xxxlg-xxxxlg;
+  @include faq-xxxlg-xxxxlg;
+  @include history-xxxlg-xxxxlg;
+  @include pricing-xxxlg-xxxxlg;
+  @include contact-xxxlg-xxxxlg;
+  @include map-xxxlg-xxxxlg;
+  @include form-xxxlg-xxxxlg;
+  @include intro-xxxlg-xxxxlg;
+  @include fields-xxxlg-xxxxlg;
+  @include company-xxxlg-xxxxlg;
+  @include typography-xxxlg-xxxxlg;
+  @include footer-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  // @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  h1 {
+    font-size: 45px;
+  }
+  h2 {
+    font-size: 35px;
+  }
+  h4 {
+    font-size: 20px;
+  }
+  p {
+    &.big {
+      font-size: 16px;
+    }
+  }
+  body {
+    font-size: 16px;
+    line-height: 150%;
+  }
+  .social {
+    position: static;
+    transform: translate(0);
+  }
+  .lang {
+    font-size: 18px;
+    line-height: 24px;
+    &__head {
+      padding: 5px 10px;
+    }
+    &__body {
+      top: unset;
+      bottom: calc(100% + 10px);
+      border: unset;
+      border-bottom: 2px solid $primary;
+      box-shadow: 2px 29px 63px rgba(0, 0, 0, 0.1);
+      border-radius: 10px 10px 0 0;
+      opacity: 1;
+      visibility: visible;
+      display: none;
+      &.active {
+        display: block;
+        animation: fadeIn 0.3s;
+      }
+    }
+  }
+  .search {
+    &Btn {
+      &.hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+    }
+    &__inner {
+      padding: 110px 30px 0;
+    }
+  }
+  .modall {
+    &__inner {
+      padding: 90px 0 60px;
+      &-close {
+        top: 30px;
+        right: 30px;
+      }
+    }
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include info-xlg-xxlg;
+  @include about-xlg-xxlg;
+  @include team-xlg-xxlg;
+  @include reviews-xlg-xxlg;
+  @include faq-xlg-xxlg;
+  @include history-xlg-xxlg;
+  @include pricing-xlg-xxlg;
+  @include contact-xlg-xxlg;
+  @include map-xlg-xxlg;
+  @include form-xlg-xxlg;
+  @include intro-xlg-xxlg;
+  @include fields-xlg-xxlg;
+  @include company-xlg-xxlg;
+  @include typography-xlg-xxlg;
+  @include footer-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1 {
+    font-size: 40px;
+  }
+  h2 {
+    font-size: 30px;
+  }
+  @include map-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h1 {
+    font-size: 34px;
+  }
+  .button {
+    &.secondary {
+      padding: 12px 18px;
+      font-size: 18px;
+      line-height: 22px;
+      svg {
+        width: 18px;
+        height: 18px;
+        margin-right: 12px;
+      }
+    }
+  }
+  @include hero-md-lg;
+  @include info-md-lg;
+  @include about-md-lg;
+  @include team-md-lg;
+  @include reviews-md-lg;
+  @include faq-md-lg;
+  @include history-md-lg;
+  @include pricing-md-lg;
+  @include contact-md-lg;
+  @include map-md-lg;
+  @include form-md-lg;
+  @include intro-md-lg;
+  @include fields-md-lg;
+  @include company-md-lg;
+  @include typography-md-lg;
+  @include footer-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 48px;
+  }
+  h2 {
+    font-size: 48px;
+  }
+  h3 {
+    &.sm {
+      font-size: 25px;
+      line-height: 140%;
+    }
+  }
+  p {
+    &.big {
+      font-size: 18px;
+    }
+  }
+  body {
+    font-size: 18px;
+  }
+  .button {
+    font-size: 20px;
+    line-height: 30px;
+    span {
+      width: 36px;
+      height: 36px;
+      margin-left: 20px;
+    }
+  }
+  .search {
+    &__inner {
+      padding: 105px 20px 0;
+      justify-content: center;
+    }
+    &Input {
+      padding: 7px;
+      width: 85%;
+      button {
+        width: 40px;
+        height: 40px;
+      }
+      input {
+        padding: 15px 60px 15px 30px;
+      }
+    }
+  }
+  .editor-block {
+    .table {
+      &__wrapper {
+        border-radius: 14px;
+      }
+    }
+  }
+  .modall {
+    &__inner {
+      padding: 80px 0 50px;
+      &-close {
+        top: 20px;
+        right: 20px;
+        width: 40px;
+        height: 40px;
+      }
+    }
+  }
+  @include header-sm-md;
+  @include nav-sm-md;
+  @include hero-sm-md;
+  @include info-sm-md;
+  @include faq-sm-md;
+  @include contact-sm-md;
+  @include form-sm-md;
+  @include form-sm-md;
+  @include fields-sm-md;
+  @include intro-sm-md;
+  @include company-sm-md;
+  @include footer-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include about-sm-md-extra;
+  @include team-sm-md-extra;
+  @include reviews-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  .check {
+    p {
+      font-size: 16px;
+    }
+  }
+  .editor-block {
+    ul {
+      padding-left: 30px;
+    }
+    ol {
+      padding-left: 30px;
+    }
+    h4 {
+      margin-bottom: 15px;
+    }
+  }
+  .breadcrumb {
+    h5 {
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 30px;
+      letter-spacing: 0;
+    }
+  }
+  @include header-xsm-sm;
+  @include faq-xsm-sm;
+  @include history-xsm-sm;
+  @include pricing-xsm-sm;
+  @include fields-xsm-sm;
+  @include map-xsm-sm;
+  @include company-xsm-sm;
+  @include footer-xsm-sm;
+}
+// 420px
+@include xxsm-xsm {
+  h1 {
+    font-size: 30px;
+  }
+  h2 {
+    font-size: 30px;
+  }
+  .search {
+    &Input {
+      width: 100%;
+    }
+  }
+  .breadcrumb {
+    h5 {
+      font-size: 18px;
+    }
+    span {
+      margin: 0 12px;
+      width: 12px;
+      height: 12px;
+    }
+  }
+  .editor-block {
+    table {
+      tr {
+        th,
+        td {
+          font-size: 10px;
+          padding: 8px 10px;
+        }
+      }
+    }
+    .table {
+      &__wrapper {
+        border-radius: 10px;
+      }
+    }
+  }
+  // @include hero-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}

@@ -1,0 +1,245 @@
+.reviews {
+  margin: 150px 0;
+  &__inner {
+    &-title {
+      text-align: center;
+      max-width: 1072px;
+      margin: 0 auto 30px;
+    }
+    &-slider {
+      margin: 0 -15px;
+      padding-bottom: 80px;
+      position: relative;
+    }
+    h2 {
+      display: inline-block;
+      background: linear-gradient(180deg, #0058a9 0%, #001325 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-fill-color: transparent;
+      margin-bottom: 30px;
+    }
+    .slick {
+      &-track {
+        display: flex !important;
+      }
+      &-slide {
+        height: unset !important;
+        margin: 0 15px;
+        opacity: 0.6;
+        transition: 0.3s ease;
+      }
+      &-current {
+        opacity: 1;
+      }
+      &-list {
+        padding: 0 !important;
+      }
+      &-arrow {
+        width: 50px;
+        height: 50px;
+        position: absolute;
+        z-index: 3;
+        top: unset;
+        bottom: 0;
+        transform: translate(0);
+        border-radius: 50%;
+        background-color: $black;
+        transition: 0.3s ease;
+        &:hover {
+          opacity: 1;
+          background-color: $primary;
+        }
+        &:focus {
+          opacity: 1;
+          background-color: $primary;
+        }
+        &::before {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          content: "";
+          transform: translate(-50%, -50%);
+          background: url("../images/icons/arrow-right.svg");
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position: center;
+          width: 24px;
+          height: 14px;
+          opacity: 1;
+        }
+      }
+      &-prev {
+        left: unset;
+        right: calc(50% + 5px);
+        &::before {
+          transform: translate(-50%, -50%) scaleX(-1);
+        }
+      }
+      &-next {
+        right: unset;
+        left: calc(50% + 5px);
+      }
+    }
+  }
+  &Item {
+    background: rgba($black, 0.05);
+    border: 1px solid rgba($black, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    &__info {
+      display: flex;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+    &__avatar {
+      width: 50px;
+      height: 50px;
+      display: flex;
+      margin-right: 15px;
+      img {
+        @include fullImage;
+      }
+    }
+    &__name {
+      width: calc(100% - 65px);
+      p {
+        line-height: 100%;
+      }
+    }
+    h6 {
+      color: $black;
+      font-weight: 500;
+      margin-bottom: 10px;
+      line-height: 100%;
+    }
+  }
+}
+// 1680px
+@mixin reviews-xxxxxlg-xxxxxxlg {
+  .reviews {
+  }
+}
+// 1500px
+@mixin reviews-xxxxlg-xxxxxlg {
+  .reviews {
+  }
+}
+// 1380px
+@mixin reviews-xxxlg-xxxxlg {
+  .reviews {
+    margin: 120px 0;
+    &__inner {
+      &-slider {
+        margin: 0 -10px;
+      }
+      .slick {
+        &-slide {
+          margin: 0 10px;
+        }
+      }
+    }
+  }
+}
+// 1250px
+@mixin reviews-xlg-xxlg-extra {
+  .reviews {
+  }
+}
+// 1180px
+@mixin reviews-xlg-xxlg {
+  .reviews {
+    margin: 90px 0;
+    &__inner {
+      &-slider {
+        margin: 0 -6px;
+      }
+      .slick {
+        &-slide {
+          margin: 0 6px;
+        }
+      }
+      h2 {
+        margin-bottom: 20px;
+      }
+    }
+    &Item {
+      padding: 20px;
+      &__info {
+        margin-bottom: 20px;
+      }
+      p {
+        font-size: 16px;
+      }
+    }
+  }
+}
+// 1024px
+@mixin reviews-lg-xlg {
+  .reviews {
+  }
+}
+// 930px
+@mixin reviews-md-lg {
+  .reviews {
+    margin: 70px 0;
+    &__inner {
+      &-slider {
+        margin: 0 auto;
+        max-width: 420px;
+      }
+      .slick {
+        &-slide {
+          margin: 0 10px;
+        }
+        &-list {
+          overflow: visible !important;
+        }
+      }
+    }
+  }
+}
+// 750px
+@mixin reviews-sm-md {
+  .reviews {
+  }
+}
+// 650px
+@mixin reviews-sm-md-extra {
+  .reviews {
+    &__inner {
+      &-title {
+        margin-bottom: 20px;
+      }
+      &-slider {
+        margin: 0 -10px;
+        max-width: unset;
+      }
+      .slick  {
+        &-slide {
+          opacity: 1;
+        }
+      }
+    }
+    &Item {
+      padding: 30px 20px;
+      &__info {
+        margin-bottom: 30px;
+      }
+      p {
+        font-size: 18px;
+      }
+    }
+  }
+}
+// 540px
+@mixin reviews-xsm-sm {
+  .reviews {
+  }
+}
+// 420px
+@mixin reviews-xxsm-xsm {
+  .reviews {
+  }
+}

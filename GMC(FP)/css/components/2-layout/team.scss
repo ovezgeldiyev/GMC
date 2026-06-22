@@ -1,0 +1,186 @@
+.team {
+  margin: 150px 0;
+  &__inner {
+    &-title {
+      text-align: center;
+      max-width: 1164px;
+      margin: 0 auto 40px;
+    }
+    &-row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -10px 20px;
+    }
+    &-foot {
+      display: flex;
+      justify-content: center;
+    }
+    h2 {
+      margin-bottom: 30px;
+      color: $primary;
+    }
+  }
+  &Item {
+    margin: 10px;
+    width: calc(33.3% - 20px);
+    background: rgba($primary, 0.05);
+    border: 1px solid rgba($primary, 0.2);
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    padding: 11px;
+    &:hover {
+      opacity: 1;
+      img {
+        transform: scale(1.1);
+      }
+    }
+    &__content {
+      padding: 30px 20px 20px;
+    }
+    &__image {
+      width: 100%;
+      border-radius: 26px;
+      position: relative;
+      padding-bottom: 75%;
+      overflow: hidden;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        transition: 0.3s ease;
+      }
+    }
+    h4 {
+      color: $primary;
+      margin-bottom: 5px;
+    }
+  }
+}
+// 1380px
+@mixin team-xxxlg-xxxxlg {
+  .team {
+    margin: 120px 0;
+  }
+}
+// 1180px
+@mixin team-xlg-xxlg {
+  .team {
+    margin: 90px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 30px;
+      }
+      &-row {
+        margin: 0 -6px 20px;
+      }
+    }
+    &Item {
+      width: calc(33.3% - 12px);
+      margin: 6px;
+    }
+  }
+}
+// 930px
+@mixin team-md-lg {
+  .team {
+    margin: 70px 0;
+    &__inner {
+      &-row {
+        &.slider {
+          padding-bottom: 70px;
+          position: relative;
+          margin: 0 -10px 30px -10px;
+        }
+      }
+      .slick {
+        &-track {
+          display: flex !important;
+        }
+        &-slide {
+          height: unset !important;
+          margin: 0 10px;
+        }
+        &-arrow {
+          width: 50px;
+          height: 50px;
+          position: absolute;
+          z-index: 3;
+          top: unset;
+          bottom: 0;
+          transform: translate(0);
+          border-radius: 50%;
+          background-color: $primary;
+          transition: 0.3s ease;
+          &:hover {
+            opacity: 1;
+            background-color: #001325;
+          }
+          &:focus {
+            opacity: 1;
+            background-color: #001325;
+          }
+          &::before {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            content: "";
+            transform: translate(-50%, -50%);
+            background: url("../images/icons/arrow-right.svg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 24px;
+            height: 14px;
+            opacity: 1;
+          }
+        }
+        &-prev {
+          left: unset;
+          right: calc(50% + 5px);
+          &::before {
+            transform: translate(-50%, -50%) scaleX(-1);
+          }
+        }
+        &-next {
+          right: unset;
+          left: calc(50% + 5px);
+        }
+      }
+    }
+    &Item {
+      width: calc(50% - 12px);
+    }
+  }
+}
+// 650px
+@mixin team-sm-md-extra {
+  .team {
+    &__inner {
+      &-row {
+        position: relative;
+        margin: 0 0 30px 0;
+        flex-direction: column;
+      }
+    }
+    &Item {
+      padding: 10px;
+      width: 100%;
+      margin: 0 0 14px 0;
+      &:last-child {
+        margin: 0;
+      }
+      &__image {
+        padding-bottom: 95%;
+      }
+    }
+    .slick {
+      &-list {
+        overflow: visible !important;
+      }
+    }
+  }
+}
